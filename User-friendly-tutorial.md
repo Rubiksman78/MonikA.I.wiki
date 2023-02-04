@@ -20,7 +20,7 @@ For the full voicing mode:
 - Do the same steps 
 - Instead of launching `main.exe`, launch `voice.exe`
 
-![voicing](https://github.com/Rubiksman78/MonikA.I/images/voicing.png)
+[[https://github.com/Rubiksman78/MonikA.I/blob/main/images/voicing.png]]
 
 Your antivirus might block the execution of the file but it is a common issue with `pyinstaller` to convert python files to executables. All the code is available here for transparency.
 
