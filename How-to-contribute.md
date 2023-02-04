@@ -1,4 +1,6 @@
-# To do (feel free to add more suggestions)
+# To do
+
+These are some ideas that come in my mind but it is surely not exhaustive. Feel free to give suggestions on Issues or on the discord server.
 
 - Improve dialogs to introduce the Submod the first time (telling what it does, how is it different from actual Monika) :white_check_mark:
 - Add saving history of conversations to see again your best interactions
@@ -12,6 +14,7 @@
 - Speech to text to convert your own voice in text and directly speak with Monika :white_check_mark:
 - Better face emotions detection :white_check_mark:
 - Add possibility to see when microphone starts recording in the game for STT :white_check_mark:
+
 
 # How can you contribute:
 
