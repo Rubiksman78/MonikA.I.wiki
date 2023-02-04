@@ -23,9 +23,3 @@ For the full voicing mode:
 [[https://github.com/Rubiksman78/MonikA.I/blob/main/images/voicing.png]]
 
 Your antivirus might block the execution of the file but it is a common issue with `pyinstaller` to convert python files to executables. All the code is available here for transparency.
-
-## :fire: Features
-
-- Allow Monika to finally see you through the webcam and react to your emotions (not supported on user version yet)
-- Speak without scripted text with Monika using the latest chatbots from Character AI or HuggingFace DialoGPT
-- Hear Monika speak with a Text to Speech module using extracts of voiced dialogues
