@@ -1,4 +1,5 @@
-To do:
+#To do
+
 - Improve dialogs to introduce the Submod the first time (telling what it does, how is it different from actual Monika) :white_check_mark:
 - Add saving history of conversations to see again your best interactions
 - Making it like a messaging app with questions/answers listed on a same window
@@ -11,4 +12,18 @@ To do:
 - Speech to text to convert your own voice in text and directly speak with Monika :white_check_mark:
 - Better face emotions detection :white_check_mark:
 - Add possibility to see when microphone starts recording in the game for STT :white_check_mark:
-- *Feel free to suggest improvements or new AI features you would like to see*
+
+# How can you contribute:
+
+## Simple scripting
+
+Renpy files are accessible on the repository [here](https://github.com/Rubiksman78/MonikA.I/blob/main/game/Submods/AI_submod).
+You can check out `monikai_topics.rpy` with a set of scripted dialogues to introduce the mod, announce some bugs...etc. Feel free to propose better ones, tune the facial expressions or other topics you find pertinents in this submod
+
+## More coding in renpy
+
+There are other renpy files available:
+- `monikai_buttons.rpy` for the buttons on the main screen to use text chat or voice chat
+- `monikai_chat.rpy` for the main functions about chatting with the bot
+- `monikai_voicing.rpy` to overwrite the `renpy.say` for the full voicing mode
+- `monikai_emotion.rpy` to do the facial emotion detection (available soon)
