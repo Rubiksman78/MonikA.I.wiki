@@ -1,4 +1,4 @@
-#To do
+# To do (feel free to add more suggestions)
 
 - Improve dialogs to introduce the Submod the first time (telling what it does, how is it different from actual Monika) :white_check_mark:
 - Add saving history of conversations to see again your best interactions
