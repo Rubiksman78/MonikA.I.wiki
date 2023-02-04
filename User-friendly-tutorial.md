@@ -1,3 +1,5 @@
+# Chatting mode
+
 - Go to the Github project: https://github.com/Rubiksman78/MonikA.I
 - Go to Releases
 ![release](https://cdn.discordapp.com/attachments/1063968734831706217/1063968923382464692/tuto1.png)
@@ -16,10 +18,12 @@
 
 ![GUI](https://cdn.discordapp.com/attachments/1063968734831706217/1063969409133187102/tuto4.png)
 
-For the full voicing mode:
+# Full voicing mode:
+
 - Do the same steps 
 - Instead of launching `main.exe`, launch `voice.exe`
 [[https://github.com/Rubiksman78/MonikA.I/blob/main/images/voicing.png]]
 - Wait for the message `Waiting for connection...` to appear and launch DDLC
 
+# Common notes
 Your antivirus might block the execution of the file but it is a common issue with `pyinstaller` to convert python files to executables. All the code is available here for transparency.
