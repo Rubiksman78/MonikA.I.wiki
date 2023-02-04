@@ -1,3 +1,4 @@
+To do:
 - Improve dialogs to introduce the Submod the first time (telling what it does, how is it different from actual Monika) :white_check_mark:
 - Add saving history of conversations to see again your best interactions
 - Making it like a messaging app with questions/answers listed on a same window
