@@ -27,3 +27,9 @@ There are other renpy files available:
 - `monikai_chat.rpy` for the main functions about chatting with the bot
 - `monikai_voicing.rpy` to overwrite the `renpy.say` for the full voicing mode
 - `monikai_emotion.rpy` to do the facial emotion detection (available soon)
+
+## Python code
+
+You can take a look at the source code if you want to uprade things concerning the tkinter login interface `login_screen.py` or the main scripts like `main.py` (chat) or `voicing.py` (full voicing).
+
+There are other scripts that can be useful in the repository, some of them are in the folder `old_scripts` because they are no longer indate with the releases.
