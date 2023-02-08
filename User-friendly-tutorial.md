@@ -3,7 +3,7 @@
 - Go to the Github project: https://github.com/Rubiksman78/MonikA.I
 - Go to Releases
 ![release](https://cdn.discordapp.com/attachments/1063968734831706217/1063968923382464692/tuto1.png)
-- Download MonikA.I-version.zip and game.zip
+- Download MonikA.I-version.zip and MonikA.I-game-version.zip
 ![release2](https://cdn.discordapp.com/attachments/1063968734831706217/1063969007230795776/tuto2.png)
 - Unzip game.zip and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
 ![release3](https://cdn.discordapp.com/attachments/1063968734831706217/1063969077086916618/tuto3.png)
