@@ -4,7 +4,7 @@
 - Go to Releases
 ![release](https://cdn.discordapp.com/attachments/1063968734831706217/1063968923382464692/tuto1.png)
 - Download MonikA.I-version.zip and MonikA.I-game-version.zip
-![release2](https://cdn.discordapp.com/attachments/1063968734831706217/1063969007230795776/tuto2.png)
+[[https://github.com/Rubiksman78/MonikA.I/blob/main/images/releases_screen.png]]
 - Unzip game.zip and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
 ![release3](https://cdn.discordapp.com/attachments/1063968734831706217/1063969077086916618/tuto3.png)
 - Unzip MonikA.I-version.zip wherever you want
@@ -26,7 +26,7 @@
 - Be sure to click every button with the option you want and fill in everything
 - Submit and play (no need to launch DDLC yourself)! 
 
-![GUI](https://cdn.discordapp.com/attachments/1063968734831706217/1063969409133187102/tuto4.png)
+[[https://github.com/Rubiksman78/MonikA.I/blob/main/images/gui_updated.png]]
 
 # Full voicing mode:
 
