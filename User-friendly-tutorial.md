@@ -10,10 +10,20 @@
 - Unzip MonikA.I-version.zip wherever you want
 - Go to MonikA.I-version -> dist -> main -> main.exe and double click the executable
 ![release4](https://cdn.discordapp.com/attachments/1063968734831706217/1063969321757458592/tuto5.png)
-- One launched, enter your email (not username) and password from your character.ai account
-- Write the path of your DDLC folder 
-- Choose character (0 or 1 now) and other options
-- Be sure to click every button with the option you want
+
+Explanation of the inputs:
+- Email/Password: your logins for CAI (Email only, won't work if you registered with Google but you can create an account with gmail for instance)
+- Game Path: the absolute path of your DDLC folder, it should look like `C:\...\DDLC-1.1.1`
+- Choose Character: the character you want to use from CAI (only 2 choices for now)
+- Use Character AI: use chatbot from CAI or not
+- Use TTS: use speech generation with the chatbot
+- Use Debug Mode: display browser in case of issues with the connection
+- Continue from last chat: continue from the previous chat on CAI
+- Use Camera: use webcame emotion detection feature
+- Time Interval For Camera: time between each webcam capture for when Monika reacts to your emotions
+- Use Saved Config: use previous settings directly (click No if it is the first time you open the exe or if you changed something in your inputs)
+
+- Be sure to click every button with the option you want and fill in everything
 - Submit and play (no need to launch DDLC yourself)! 
 
 ![GUI](https://cdn.discordapp.com/attachments/1063968734831706217/1063969409133187102/tuto4.png)
