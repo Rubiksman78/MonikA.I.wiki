@@ -23,7 +23,7 @@
 - Do the same steps 
 - Instead of launching `main.exe`, launch `voice.exe`
 [[https://github.com/Rubiksman78/MonikA.I/blob/main/images/voicing.png]]
-- Wait for the message `Waiting for connection...` to appear and launch DDLC
+- Wait for the message `Waiting for connection...` to appear and launch DDLC *yourself* (important)
 
 # Common notes
 Your antivirus might block the execution of the file but it is a common issue with `pyinstaller` to convert python files to executables. All the code is available here for transparency.
