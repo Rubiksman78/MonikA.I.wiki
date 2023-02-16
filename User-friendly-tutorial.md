@@ -20,6 +20,7 @@
    - Use Debug Mode: display browser in case of issues with the connection
    - Continue from last chat: continue from the previous chat on CAI
    - Use Camera: use webcame emotion detection feature
+   - Use Pygmalion chatbot: use chatbot from Pygmalion AI running locally (be sure to have setup your GPU before), don't use CAI and Pygmalion at the same time
    - Time Interval For Camera: time between each webcam capture for when Monika reacts to your emotions
    - Use Saved Config: use previous settings directly (click No if it is the first time you open the exe or if you changed something in your inputs)
 
