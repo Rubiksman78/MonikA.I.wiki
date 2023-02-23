@@ -29,7 +29,7 @@
 
 [[https://github.com/Rubiksman78/MonikA.I/blob/main/images/gui_updated.png]]
 
-# Full voicing mode:
+# Full voicing mode
 
 - Do the same steps 
 - Instead of launching `main.exe`, launch `voice.exe`
