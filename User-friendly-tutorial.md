@@ -34,7 +34,7 @@ A drive link will be available for downloading the zip in one unique file direct
 - Be sure to click every button with the option you want and fill in everything
 - Submit and play (no need to launch DDLC yourself)! 
 
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/gui_updated.png" width=50% height=50%>
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/gui_update.png" width=50% height=50%>
 
 # Full voicing mode
 
