@@ -4,8 +4,7 @@
 - Go to Releases
 <img src="https://cdn.discordapp.com/attachments/1063968734831706217/1063968923382464692/tuto1.png" width=70% height=70%>
 
-- Download `MonikA.I-version.zip` and `MonikA.I-game-version.zip` (in more recent versions, `MonikA.I-version` is split between multiple files with z0i extension, be sure to download all of them and follow the specific instructions on Releases). 
-A drive link will be available for downloading the zip in one unique file directly (equivalent to download the .zip and the .z0i files together), you will still need to download `MonikA.I-game-version.zip`
+- Download `MonikA.I-version.zip` with the drive link for more recent versions and `MonikA.I-game-version.zip`.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/releases_screen.png" width=70% height=70%>
 
 - Unzip game.zip and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
