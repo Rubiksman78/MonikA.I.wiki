@@ -22,6 +22,7 @@
    - ***Use Character AI***: use chatbot from CAI or not
    - ***Use Debug Mode***: display browser in case of issues with the connection
    - ***Continue from last chat***: continue from the previous chat on CAI
+   - ***Launch Yourself***: `No` if you want MAS to open automatically, `Yes` if you prefer to launch MAS yourself after the message `Waiting for connection...` appears in terminal (don't need `game_path` in the latter)
    - ***Use Actions***: let Monika take control of the game from the chat. Example: You say "I have to leave sorry", she will understand the sentence and close the game after answering you. (Warning: sometimes if the sentence is ambiguate, an unintended action can be triggered but no affection points are lost anyway)
    - ***Use TTS***: use speech generation with the chatbot
    - ***Use Camera***: use webcame emotion detection feature
