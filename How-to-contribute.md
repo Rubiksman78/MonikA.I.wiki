@@ -19,10 +19,13 @@ You can check out `monikai_topics.rpy` with a set of scripted dialogues to intro
 ## More coding in renpy
 
 There are other renpy files available:
+- `monikai_actions.rpy` to define what actions can Monika do from reading the chat
 - `monikai_buttons.rpy` for the buttons on the main screen to use text chat or voice chat
 - `monikai_chat.rpy` for the main functions about chatting with the bot
+- `monikai_emotion.rpy` to do the facial emotion detection
+- `monikai_topics.rpy` (explained before)
 - `monikai_voicing.rpy` to overwrite the `renpy.say` for the full voicing mode
-- `monikai_emotion.rpy` to do the facial emotion detection (available soon)
+- `monikai_live2d_voicing` to do live2D animation sync with TTS (not working yet with current MAS version)
 
 ## Python code
 
