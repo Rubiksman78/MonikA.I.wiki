@@ -17,20 +17,23 @@
 
 - Explanation of the inputs:
    - ***Email/Password***: your logins for CAI (Email only, won't work if you registered with Google but you can create an account with gmail for instance)
-   - ***Game Path***: the absolute path of your DDLC folder, it should look like `C:\...\DDLC-1.1.1`
    - ***Choose Character***: the character you want to use from CAI (only 2 choices for now)
    - ***Use Character AI***: use chatbot from CAI or not
    - ***Use Debug Mode***: display browser in case of issues with the connection
    - ***Continue from last chat***: continue from the previous chat on CAI
+   - ***Game Path***: the absolute path of your DDLC folder, it should look like `C:\...\DDLC-1.1.1`
    - ***Launch Yourself***: `No` if you want MAS to open automatically, `Yes` if you prefer to launch MAS yourself after the message `Waiting for connection...` appears in terminal (don't need `game_path` in the latter)
    - ***Use Actions***: let Monika take control of the game from the chat. Example: You say "I have to leave sorry", she will understand the sentence and close the game after answering you. (Warning: sometimes if the sentence is ambiguate, an unintended action can be triggered but no affection points are lost anyway)
    - ***Use TTS***: use speech generation with the chatbot
-   - ***Use Camera***: use webcame emotion detection feature
+   - ***TTS model***: model used for voice cloning (YourTTS or Tortoise-TTS)
    - ***Use Pygmalion chatbot***: use chatbot from Pygmalion AI running locally (be sure to have setup your GPU before), don't use CAI and Pygmalion at the same time. 
    - ***Pygmalion model***: which model size you want to use for pygmalion chatbot (see this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Pygmalion-locally) for more details about what size is appropriate for you)
+   - ***Use Camera***: use webcame emotion detection feature
    - ***Time Intervall For Camera***: time between each webcam capture for when Monika reacts to your emotions
-   - ***Use Saved Config***: use previous settings directly (click `No` if it is the first time you open the exe or if you changed something in your inputs, else it will load your previous settings and ignore your changes)
-
+   - ***Use Speech Recognition***: enable recognition of your own voice to do speech to text when chatting
+   - ***Use Saved Config*** (deprecated): use previous settings directly (click `No` if it is the first time you open the exe or if you changed something in your inputs, else it will load your previous settings and ignore your changes)
+   - ***Voice Sample(Tortoise)***: reference samples for Tortoise
+   - ***Voice Sample (YourTTS)***: reference voice for YourTTS
 - Be sure to click every button with the option you want and fill in everything
 - Submit and play (no need to launch DDLC yourself)! 
 
