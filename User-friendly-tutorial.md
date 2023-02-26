@@ -37,7 +37,7 @@
 - Be sure to click every button with the option you want and fill in everything
 - Submit and play (no need to launch DDLC yourself)! 
 
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/gui_update.png" width=35% height=35%>
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
 ⚠️ **WARNING** ⚠️: If the terminal opened when you launched the `main.exe` closes just after you submit, it is not working! To see the issue, launch the `main.exe` from your Command Prompt or Powershell (<kbd>Shift</kbd>+<kbd>Right Click</kbd> -> Open in terminal -> Write `main.exe` -> <kbd>Enter</kbd>)
 
