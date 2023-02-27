@@ -47,7 +47,7 @@
 
 To update to versions coming after 1.6.1, you'll just have to:
 - Run `git pull` in the project folder to update python scripts 
-- To update of there are new modules, run `setup.bat` again
+- To update if there are new modules, run `update.bat`
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
 
 # How to add new Pygmalion and other chatbot models now
