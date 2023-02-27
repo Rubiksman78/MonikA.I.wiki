@@ -3,19 +3,18 @@
 - Install `git` for your OS: https://git-scm.com/downloads
 - Go to the Github project: https://github.com/Rubiksman78/MonikA.I
 - Go to `Releases` and download:
-   - `venv_cpu-version.zip` with the drive link if you use your CPU or 
-   - `venv_gpu-version.zip` if you use your GPU and 
    - `MonikA.I-game-version.zip`
 - Unzip `MonikA.I-game-version.zip` and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
 <img src="https://cdn.discordapp.com/attachments/1063968734831706217/1063969077086916618/tuto3.png" width=50% height=50%>
 
 ## Setup the python files
 
+- Install Python 3.8.10 from the official website: https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe (be sure to click Add to Path when launching the installer)
 - On the folder where you want to install the project (not necessarily and not advised in your DDLC folder), open a Command Prompt or Powershell and run this command `git clone https://github.com/Rubiksman78/MonikA.I.git`
-- Extract here the file `venv_cpu-version.zip` or `venv_gpu-version.zip` in this folder, it should just be a folder named `venv` after that.
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_1.png" width=35% height=35%>
 
-- Double click `setup.bat` to install TTS folders. If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`)
+
+- Double click `setup.bat` to install all the requirements and the TTS folders.
+- If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`)
 - Double click `run.bat` to launch the main and follow the incoming instructions.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
@@ -48,8 +47,8 @@
 
 To update to versions coming after 1.6.1, you'll just have to:
 - Run `git pull` in the project folder to update python scripts 
+- To update of there are new modules, run `setup.bat` again
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
-- Download the `venv_cpu-version` or `venv_gpu-version` if something has changed in the modules, it will be indicated if it is the case
 
 # How to add new Pygmalion and other chatbot models now
 
