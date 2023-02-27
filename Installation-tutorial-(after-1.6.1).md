@@ -15,7 +15,7 @@
 - Extract here the file `venv_cpu-version.zip` or `venv_gpu-version.zip` in this folder, it should just be a folder named `venv` after that.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_1.png" width=35% height=35%>
 
-- Double click `setup.bat` to install TTS folders. If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details)
+- Double click `setup.bat` to install TTS folders. If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`)
 - Double click `run.bat` to launch the main and follow the incoming instructions.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
