@@ -51,6 +51,16 @@ To update to versions coming after 1.6.1, you'll just have to:
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
 - Download the `venv_cpu-version` or `venv_gpu-version` if something has changed in the modules, it will be indicated if it is the case
 
+# How to add new Pygmalion and other chatbot models now
+
+- On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
+- Follow the instructions to download the model like this on your Command Prompt or Powershell opened wherever you want:
+```
+git lfs install
+git clone https://huggingface.co/PygmalionAI/pygmalion-2.7b
+```
+- Once the download is finished, put the folder created in `chatbot_models` in the Monik.A.I folder. You will be able to choose it in your next login !
+
 # Action control feature
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
