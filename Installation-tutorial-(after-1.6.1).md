@@ -44,7 +44,7 @@
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
-#Update new versions
+# Update new versions
 
 To update to versions coming after 1.6.1, you'll just have to:
 - Run `git pull` in the project folder to update python scripts 
