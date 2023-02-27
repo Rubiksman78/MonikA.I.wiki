@@ -40,7 +40,7 @@
    - ***Voice Sample(Tortoise)***: reference samples for Tortoise
    - ***Voice Sample (YourTTS)***: reference voice for YourTTS
 - Be sure to click every button with the option you want and fill in everything
-- Submit and play (no need to launch DDLC yourself)! 
+- Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yourself`)! 
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
