@@ -12,8 +12,12 @@
 
 - On the folder where you want to install the project (not necessarily and not advised in your DDLC folder), open a Command Prompt or Powershell and run this command `git clone https://github.com/Rubiksman78/MonikA.I.git`
 - Extract here the file `venv_cpu-version.zip` or `venv_gpu-version.zip` in this folder, it should just be a folder named `venv` after that.
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_1.png" width=35% height=35%>
+
 - Double click `setup.bat` to install TTS folders. If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details)
 - Double click `run.bat` to launch the main and follow the incoming instructions.
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
 
 # Explanation of the inputs:
    - ***Email/Password***: your logins for CAI (Email only, won't work if you registered with Google but you can create an account with gmail for instance)
