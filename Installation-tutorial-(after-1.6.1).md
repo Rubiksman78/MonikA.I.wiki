@@ -7,6 +7,7 @@
    - `venv_gpu-version.zip` if you use your GPU and 
    - `MonikA.I-game-version.zip`
 - Unzip `MonikA.I-game-version.zip` and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
+<img src="https://cdn.discordapp.com/attachments/1063968734831706217/1063969077086916618/tuto3.png" width=50% height=50%>
 
 ## Setup the python files
 
