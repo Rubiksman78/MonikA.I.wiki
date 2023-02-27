@@ -12,6 +12,7 @@
 - Install Python 3.8.10 from the official website: https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe (be sure to click Add to Path when launching the installer)
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_4.png" width=40% height=40%>
 
+- If you don't have Visual Studio C++ setup, follow this [tutorial](https://stackoverflow.com/questions/64261546/how-to-solve-error-microsoft-visual-c-14-0-or-greater-is-required-when-inst), it is mandatory for having TTS well built.
 - On the folder where you want to install the project (not necessarily and not advised in your DDLC folder), open a Command Prompt or Powershell and run this command `git clone https://github.com/Rubiksman78/MonikA.I.git`
 
 
