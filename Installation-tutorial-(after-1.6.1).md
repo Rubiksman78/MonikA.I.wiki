@@ -17,6 +17,7 @@
 
 
 - Double click `setup_cpu.bat` or `setup_gpu.bat`(need to have GPU,CUDA and cudNN setup) to install all the requirements and the TTS folders.
+- If the last command `cp bitsanbytes` doesn't work, do it manually by copying the folder `bitsandbytes` and putting it in `venv/Lib/site-packages`, select "Overwrite existing files" if it is asked by your system.
 - If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`)
 - Double click `run.bat` to launch the main and follow the incoming instructions.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
