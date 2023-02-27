@@ -13,7 +13,7 @@
 - On the folder where you want to install the project (not necessarily and not advised in your DDLC folder), open a Command Prompt or Powershell and run this command `git clone https://github.com/Rubiksman78/MonikA.I.git`
 
 
-- Double click `setup.bat` to install all the requirements and the TTS folders.
+- Double click `setup_cpu.bat` or `setup_gpu.bat`(need to have GPU,CUDA and cudNN setup) to install all the requirements and the TTS folders.
 - If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`)
 - Double click `run.bat` to launch the main and follow the incoming instructions.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
