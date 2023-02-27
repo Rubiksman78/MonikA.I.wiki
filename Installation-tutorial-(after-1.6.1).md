@@ -2,7 +2,10 @@
 
 - Install `git` for your OS: https://git-scm.com/downloads
 - Go to the Github project: https://github.com/Rubiksman78/MonikA.I
-- Download `venv_cpu-version.zip` with the drive link if you use your CPU or `venv_gpu-version.zip` if you use your GPU and `MonikA.I-game-version.zip`
+- Go to `Releases` and download:
+   - `venv_cpu-version.zip` with the drive link if you use your CPU or 
+   - `venv_gpu-version.zip` if you use your GPU and 
+   - `MonikA.I-game-version.zip`
 - Unzip game.zip and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
 
 ## Setup the python files
