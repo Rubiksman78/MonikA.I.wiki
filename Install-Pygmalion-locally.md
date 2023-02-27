@@ -17,7 +17,7 @@ As the model is open-sourced by Pygmalion AI, you can customize a lot of things 
 - `max_new_tokens`: amount of tokens generated without counting the user input (see a token like a word)
 - `temperature`: control the randomness of the model, lower values for more deterministic but more in character answers, bigger values for more "creativity" (between 0.5-1 is good)
 - `repetition_penalty`: penalize the model for repeting same sentences or words (1.0-1.3)
-- `use_int_8`: enable int8 quantization to make the model lighter in GPU RAM. Deactivate it if your GPU is a little too old for that
+- `use_int_8`: enable int8 quantization to make the model lighter in GPU RAM. Set if to `false` if your GPU is a little too old for that
 - You can try to modify the other parameters but the previous one are the easiest to understand
 
 You can see the chat history in `chat_history.txt` which is directly load each time you launch the game to make the model remember your previous conversation.
