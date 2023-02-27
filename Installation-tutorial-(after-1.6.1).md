@@ -44,6 +44,13 @@
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
+#Update new versions
+
+To update to versions coming after 1.6.1, you'll just have to:
+- Run `git pull` in the project folder to update python scripts 
+- Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
+- Download the `venv_cpu-version` or `venv_gpu-version` if something has changed in the modules, it will be indicated if it is the case
+
 # Action control feature
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
