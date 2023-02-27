@@ -6,7 +6,7 @@
    - `venv_cpu-version.zip` with the drive link if you use your CPU or 
    - `venv_gpu-version.zip` if you use your GPU and 
    - `MonikA.I-game-version.zip`
-- Unzip game.zip and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
+- Unzip `MonikA.I-game-version.zip` and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
 
 ## Setup the python files
 
