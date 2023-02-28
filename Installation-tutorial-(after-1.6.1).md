@@ -57,6 +57,8 @@ To update to versions coming after 1.6.1, you'll just have to:
 # How to add new Pygmalion and other chatbot models now
 
 - On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=40% height=40%>
+
 - Follow the instructions to download the model like this on your Command Prompt or Powershell opened wherever you want:
 ```
 git lfs install
