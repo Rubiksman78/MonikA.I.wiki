@@ -13,7 +13,7 @@
 - Unzip `Monik.A.I-version.zip` at the location you want (avoid putting it in your DDLC folder)
 - Double click `setup_gpu.bat` if you have a GPU setup with Nvidia,CUDA,cudNN and want to use it for faster execution (Reminder: Be sure to have setup the Nvidia Drivers, **CUDA 11.7** (download the 11.7 version and not another one) and the corresponding cudNN (tutorial [here](https://medium.com/geekculture/install-cuda-and-cudnn-on-windows-linux-52d1501a8805)) )
 - Double click `run.bat` to launch the `main.py` and begin to play (bat file for `voicing.py` incoming)
-- If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`, you can move them in this folder)
+- If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`, you can move this folder in the previous folder)
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
 
