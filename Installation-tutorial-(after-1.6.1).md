@@ -29,7 +29,7 @@
    - ***Use TTS***: use speech generation with the chatbot
    - ***TTS model***: model used for voice cloning (YourTTS or Tortoise-TTS)
    - ***Use Pygmalion chatbot***: use chatbot from Pygmalion AI running locally (be sure to have setup your GPU before), don't use CAI and Pygmalion at the same time. 
-   - ***Pygmalion model***: which model size you want to use for pygmalion chatbot (see this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Pygmalion-locally) for more details about what size is appropriate for you)
+   - ***Pygmalion model***: which model size you want to use for pygmalion chatbot (see this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Pygmalion-locally) for more details about what size is appropriate for you), read next section to add models correctly
    - ***Use Camera***: use webcame emotion detection feature
    - ***Time Intervall For Camera***: time between each webcam capture for when Monika reacts to your emotions
    - ***Use Speech Recognition***: enable recognition of your own voice to do speech to text when chatting
