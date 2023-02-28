@@ -3,23 +3,17 @@
 - Install `git` for your OS: https://git-scm.com/downloads
 - Go to the Github project: https://github.com/Rubiksman78/MonikA.I
 - Go to `Releases` and download:
-   - `MonikA.I-game-version.zip`
+   - `Monik.A.I-game-version.zip`
+   - `Monik.A.I-version.zip` from the Drive li,k
 - Unzip `MonikA.I-game-version.zip` and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
 <img src="https://cdn.discordapp.com/attachments/1063968734831706217/1063969077086916618/tuto3.png" width=50% height=50%>
 
-## Setup the python files
+## Setup the main script
 
-- Install Python 3.8.10 from the official website: https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe (be sure to click Add to Path when launching the installer)
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_4.png" width=40% height=40%>
-
-- If you don't have Visual Studio C++ setup, follow this [tutorial](https://stackoverflow.com/questions/64261546/how-to-solve-error-microsoft-visual-c-14-0-or-greater-is-required-when-inst), it is mandatory for having TTS well built.
-- On the folder where you want to install the project (not necessarily and not advised in your DDLC folder), open a Command Prompt or Powershell and run this command `git clone https://github.com/Rubiksman78/MonikA.I.git`
-
-- Be sure to have only the Python3.8 version on your PC or modify your `setup.bat` line 2 `py -m venv venv` by `py -3.8 -m venv venv` if it isn't done already
-- Double click `setup_cpu.bat` or `setup_gpu.bat`(need to have GPU,CUDA and cudNN setup) to install all the requirements and the TTS folders.
-- If the last command `cp bitsanbytes` doesn't work, do it manually by copying the folder `bitsandbytes` and putting it in `venv/Lib/site-packages`, select "Overwrite existing files" if it is asked by your system.
+- Unzip `Monik.A.I-version.zip` at the location you want (avoid putting it in your DDLC folder)
+- Double click `setup_gpu.bat` if you have a GPU setup with Nvidia,CUDA,cudNN and want to use it for faster execution
+- Double click `run.bat` to launch the `main.py` and begin to play (bat file for `voicing.py` incoming)
 - If you want to customize the voice for Tortoise-TTS, it will be in `tortoise-tts-fast/tortoise/voices` (see the README for more details, there are samples in `example_samples`)
-- Double click `run.bat` to launch the main and follow the incoming instructions.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
 
@@ -50,8 +44,7 @@
 # Update new versions
 
 To update to versions coming after 1.6.1, you'll just have to:
-- Run `git pull` in the project folder to update python scripts 
-- To update if there are new modules, run `update.bat`
+- Double click `update.bat` if there is a new version announced, you won't need to download the zip again thanks to this
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
 
 # How to add new Pygmalion and other chatbot models now
