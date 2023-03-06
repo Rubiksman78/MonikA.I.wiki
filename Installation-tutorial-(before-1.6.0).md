@@ -11,8 +11,6 @@
 
 - Unzip MonikA.I-version.zip wherever you want
 - Go to MonikA.I-version -> dist -> main -> main.exe and double click the executable
-<img src="https://cdn.discordapp.com/attachments/1063968734831706217/1063969321757458592/tuto5.png" width=50% height=50%>
-
 
 - Explanation of the inputs:
    - ***Email/Password***: your logins for CAI (Email only, won't work if you registered with Google but you can create an account with gmail for instance)
