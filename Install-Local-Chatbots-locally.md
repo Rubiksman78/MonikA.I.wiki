@@ -1,6 +1,8 @@
 # Hardware specifications and setup
 
-To use Pygmalion AI models running locally, be sure to have a GPU. There are several models with different sizes:
+To use chatbots models running locally, be sure to have a GPU. 
+
+For example for Pygmalion, there are several models with different sizes:
 - 350m and 1.3b can fit in little GPUs (< 4GB of VRAM)
 - 2.7b can fit with around 6-8GB VRAM
 - 6b need at least 10GB VRAM
@@ -13,10 +15,14 @@ Int8 quantization also need specific GPUs NVIDIA only: NVIDIA Turing (RTX 20xx; 
 
 # Parameters for inference
 
-As the model is open-sourced by Pygmalion AI, you can customize a lot of things for the generation. You can change multiple parameters for inference in `pygmalion/pygmalion_config.yml`:
+As these models are open-sourced, you can customize a lot of things for the generation. You can change multiple parameters for inference in `pygmalion/pygmalion_config.yml`:
+- `char_json`: the json file containing information about Monika (persona, context, dialogue examples)
+- `context_size`: the number of sentences the chatbot remember from the history
 - `max_new_tokens`: amount of tokens generated without counting the user input (see a token like a word)
+- `model_name`: the name of the model used in the folder `chatbot_models`, it is a RWVK model, it is not a subfolder and it is a file which ends with `.pth`
 - `temperature`: control the randomness of the model, lower values for more deterministic but more in character answers, bigger values for more "creativity" (between 0.5-1 is good)
-- `repetition_penalty`: penalize the model for repeting same sentences or words (1.0-1.3)
+- `repetition_penalty`: penalize the model for repeting same sentences or words (1.0-1.3 for chatbot from HuggingFace, 0.2-0.8 for RWKV)
+- `strategy`: for RWKV. Control how you load the model on your PC (CPU or GPU), default at `cuda fp16` (full GPU). If it is too much for your GPU, you can use `cuda fp16 *n -> cpu fp32` where n is a number between 10 and 30, the bigger the n, the more will go to CPU but it will be slower. If you don't have a GPU, use `cpu fp32` (very slow).
 - `use_int_8`: enable int8 quantization to make the model lighter in GPU RAM. Set if to `false` if your GPU is a little too old for that
 - You can try to modify the other parameters but the previous one are the easiest to understand
 
