@@ -1,4 +1,6 @@
-# Explanation of the inputs:
+# About the login screen
+
+Explanation of each option:
    - ***Email/Password***: your logins for CAI (Email only, won't work if you registered with Google but you can create an account with gmail for instance)
    - ***Choose Character***: the character you want to use from CAI (only 2 choices for now)
    - ***Use Character AI***: use chatbot from CAI or not
@@ -17,12 +19,12 @@
    - ***Use Saved Config*** (deprecated): use previous settings directly (click `No` if it is the first time you open the exe or if you changed something in your inputs, else it will load your previous settings and ignore your changes)
    - ***Voice Sample(Tortoise)***: reference samples for Tortoise
    - ***Voice Sample (YourTTS)***: reference voice for YourTTS
-- Be sure to click every button with the option you want and fill in everything
-- Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yourself`)! 
+Be sure to click every button with the option you want and fill in everything
+Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yourself`)! 
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
-# How to add new Pygmalion and other chatbot models now
+# How to add new Pygmalion and other chatbot models from Huggingface Hub
 
 - On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=50% height=50%>
@@ -34,16 +36,18 @@ git clone https://huggingface.co/PygmalionAI/pygmalion-2.7b
 ```
 - Once the download is finished, put the folder created in `chatbot_models` in the Monik.A.I folder. You will be able to choose it in your next login !
 
-# Action control feature
+# Features in MAS
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
 
+You can also disable the buttons for chat on the main screen and keep only the option from the `Talk` menu.
+
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/ingame_options.png" width=20% height=20%>
 
-# Common notes
+# Antivirus warning
 Your antivirus might block the execution of the file but it is a common issue with python files. All the code is available here for transparency.
 
-## :microphone: Customize Monika's voice
+# Customize Monika's voice
 
 For Your TTS model (worse but faster, ~5s per turn):
 You can change the voice used by replacing the extract `talk_13.wav` in the `audio` folder by another audio extract. The longer the extract, the longer the TTS will take to generate the audio at each turn.
@@ -52,3 +56,8 @@ For Tortoise TTS model (better but slower, ~40s per turn): You can change the vo
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
 
 On CPU, it can take 10x more time to generate the voice (Tortoise TTS can have unexpected behaviour on CPU)
+
+# Ressources warning
+
+Because of the high usage of Machine Learning algorithms, the inference can be quite long on CPU so it is advised to have a functional GPU for a better experience.
+You would need also more RAM than usually, deactivate the TTS model, the emotion detection, the action model, the Speech recognition or the Pygmalion chatbots if it is taking too much ressources.
