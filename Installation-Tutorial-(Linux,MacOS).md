@@ -1,4 +1,4 @@
-## ❓Installation
+# Installation
 
 - Clone the repository or download the latest release (`source code.zip`)
 - Go to the project folder with your favorite IDE
@@ -37,14 +37,11 @@ To setup all the libraries:
    - Follow the instructions in the [wiki](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Pygmalion-locally)
 - For troubleshooting and other issues, don't hesitate to submit an issue
 
-## :heavy_plus_sign: Add to the game
+# Add to the game
 
 The submod is in Releases under the name `Monik.A.I-game-version.zip`. To add it to your game, you have to extract it and add it in the root of your game folder (at the same location where there is already a `game` folder).
 
-## :loudspeaker: Usage
-
-Because of the high usage of Machine Learning algorithms, the inference can be quite long on CPU so it is advised to have a functional GPU for a better experience.
-You would need also more RAM than usually, deactivate the TTS model, the emotion detection from text and/or emotion detection from face if it is taking too much ressources.
+# Usage
 
 Execute `python main.py` for the chatbot things and fill in the window the same as for the user version. Don't launch DDLC yourself, it will open automatically (unless you check the option `Launch yourself`).
 When the browser page launches, it can happen that you have to solve the captcha yourself, use debug mode if that happens.
