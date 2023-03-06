@@ -28,6 +28,20 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to local installation.
 
+# How to customize character JSON
+
+You can modify the json you give to the chatbot to make it impersonate the character better.
+It has to be in this format:
+```
+{
+"char_name":"M",
+"char_persona":"[Character(\"M\")\n{\nSpecies(\"Human\")\nPersonality(\"Friendly\" + \"Confident\") "She likes chocolate\",
+"char_greeting":"Hello, welcome to my space!",
+"world_scenario":"Roleplay in the world of DDLC",
+"example_dialogue":"<START>\nYou: Hello, how are you?\nM: I am fine thank you!"
+}
+```
+
 # Features in MAS
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
