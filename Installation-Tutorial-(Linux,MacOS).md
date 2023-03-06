@@ -47,3 +47,14 @@ Execute `python main.py` for the chatbot things and fill in the window the same 
 When the browser page launches, it can happen that you have to solve the captcha yourself, use debug mode if that happens.
 
 For voicing of the game in real time, run `python voicing.py` and launch DDLC yourself when the message `Waiting for connection...` appears.
+
+# Update new versions
+
+To update to versions coming after 1.6.1, you'll just have to:
+- Run these commands to overwrite your files with the ones on the repository:
+```
+git fetch origin
+git reset --hard origin
+"libs/pythonlib/python.exe" -m pip install --force-reinstall -r requirements.txt
+```
+- Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
