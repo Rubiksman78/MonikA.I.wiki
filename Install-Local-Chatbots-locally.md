@@ -20,6 +20,8 @@ Int8 quantization also need specific GPUs NVIDIA only: NVIDIA Turing (RTX 20xx; 
 
 # How to add these chatbots models
 
+## For most of models (not RWKV)
+
 - On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=50% height=50%>
 
@@ -29,6 +31,16 @@ git lfs install
 git clone https://huggingface.co/PygmalionAI/pygmalion-2.7b
 ```
 - Once the download is finished, put the folder created in `chatbot_models` in the Monik.A.I folder. You will be able to choose it in your next login !
+
+## For RWKV
+
+- The model recommended for each size:
+   - 169m: [RWKV-4-Pile-169M-20220807-8023.pth](https://huggingface.co/BlinkDL/rwkv-4-pile-169m/blob/main/RWKV-4-Pile-169M-20220807-8023.pth)
+   - 430m: [RWKV-4-Pile-430M-20220808-8066.pth](https://huggingface.co/BlinkDL/rwkv-4-pile-430m/blob/main/RWKV-4-Pile-430M-20220808-8066.pth)
+   - 1b5: [RWKV-4-Pile-1B5-20220929-ctx4096.pth](https://huggingface.co/BlinkDL/rwkv-4-pile-1b5/blob/main/RWKV-4-Pile-1B5-20220929-ctx4096.pth)
+   - 3b: [RWKV-4-Pile-3B-20221110-ctx4096.pth](https://huggingface.co/BlinkDL/rwkv-4-pile-3b/blob/main/RWKV-4-Pile-3B-20221110-ctx4096.pth)
+   - 7b: [RWKV-4-Pile-7B-20230109-ctx4096.pth](https://huggingface.co/BlinkDL/rwkv-4-pile-7b/blob/main/RWKV-4-Pile-7B-20230109-ctx4096.pth)
+- Download the `.pth` from the link and put it in `chatbot_models`
 
 # Parameters for inference
 
