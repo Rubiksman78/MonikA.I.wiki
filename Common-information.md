@@ -24,7 +24,7 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
-# How to add new Pygmalion and other chatbot models from Huggingface Hub
+# How to add new Pygmalion and other chatbot models
 
 - On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=50% height=50%>
