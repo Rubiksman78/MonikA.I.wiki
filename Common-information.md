@@ -24,18 +24,6 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
-# How to add new Pygmalion and other chatbot models
-
-- On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=50% height=50%>
-
-- Follow the instructions to download the model like this on your Command Prompt or Powershell opened wherever you want:
-```
-git lfs install
-git clone https://huggingface.co/PygmalionAI/pygmalion-2.7b
-```
-- Once the download is finished, put the folder created in `chatbot_models` in the Monik.A.I folder. You will be able to choose it in your next login !
-
 # Features in MAS
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
