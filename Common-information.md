@@ -24,6 +24,10 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
+# How to add chatbots
+
+Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to local installation.
+
 # Features in MAS
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
