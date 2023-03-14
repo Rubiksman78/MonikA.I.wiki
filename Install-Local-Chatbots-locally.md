@@ -51,7 +51,7 @@ As these models are open-sourced, you can customize a lot of things for the gene
 - `model_name`: the name of the model used in the folder `chatbot_models`, it is a RWVK model, it is not a subfolder and it is a file which ends with `.pth`
 - `temperature`: control the randomness of the model, lower values for more deterministic but more in character answers, bigger values for more "creativity" (between 0.5-1 is good)
 - `repetition_penalty`: penalize the model for repeting same sentences or words (1.0-1.3 for chatbot from HuggingFace, 0.2-0.8 for RWKV)
-- `strategy`: for RWKV. Control how you load the model on your PC (CPU or GPU), default at `cuda fp16` (full GPU). If it is too much for your GPU, you can use `cuda fp16 *n -> cpu fp32` where n is a number between 10 and 30, the bigger the n, the more will go to CPU but it will be slower. If you don't have a GPU, use `cpu fp32` (very slow).
+- `strategy`: for RWKV. Control how you load the model on your PC (CPU or GPU), default at `cuda fp16` (full GPU). If it is too much for your GPU, you can use `cuda fp16 *n -> cpu fp32` where n is a number between 10 and 30, the lower the n, the more will go to CPU but it will be slower. If you don't have a GPU, use `cpu fp32` (very slow).
 - `use_int_8`: enable int8 quantization to make the model lighter in GPU RAM. Set if to `false` if your GPU is a little too old for that (see requirements before)
 - You can try to modify the other parameters but the previous one are the easiest to understand
 
