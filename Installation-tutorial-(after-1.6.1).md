@@ -21,3 +21,5 @@
 To update to versions coming after 1.6.1, you'll just have to:
 - Double click `update.bat` if there is a new version announced, you won't need to download the zip again thanks to this
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
+
+You can run the updater if there are some bugs too, they might have been fixed with an update.
