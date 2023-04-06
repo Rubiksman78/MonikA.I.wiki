@@ -7,7 +7,6 @@
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/releases_screen.png" width=70% height=70%>
 
 - Unzip game.zip and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
-<img src="https://cdn.discordapp.com/attachments/1063968734831706217/1063969077086916618/tuto3.png" width=50% height=50%>
 
 - Unzip MonikA.I-version.zip wherever you want
 - Go to MonikA.I-version -> dist -> main -> main.exe and double click the executable
