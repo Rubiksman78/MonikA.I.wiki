@@ -27,7 +27,8 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 # First launch with CAI
 
 Because of frequent changes in CAI website, it is advised to join the discord server for annoucements about fixes. The first time you use it, you will need to run it with `Debug mode` on and click the close button on the first popup page that appears as indicated in the image. The next times it shouldn't be necessary.
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/popup.png" width=20% height=20%>
+
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/popup.png" width=50% height=50%>
 
 # How to add chatbots
 
