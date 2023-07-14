@@ -26,9 +26,16 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 # First launch with CAI
 
-Because of frequent changes in CAI website, it is advised to join the discord server for annoucements about fixes. The first time you use it, you will need to run it with `Debug mode` on and click the close button on the first popup page that appears as indicated in the image. The next times it shouldn't be necessary.
+Because of frequent changes in CAI website, it is advised to join the discord server for annoucements about fixes. The first time you use it, you will need to run it with `Debug mode` on and login with your account. 
+So once the browser opens you need to:
+- Close the add popup for the premium CAI
+- Close the information popup
+- Click login and enter your email+password
+- Click submit
+- Then don't do anything else and wait
+If there is a waiting queue, just wait the end of the queue to do the same steps.
 
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/popup.png" width=50% height=50%>
+You won't need to do it the next times thanks to cookies save.
 
 # How to add chatbots
 
