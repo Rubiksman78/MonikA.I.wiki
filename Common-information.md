@@ -33,6 +33,7 @@ So once the browser opens you need to:
 - Click login and enter your email+password
 - Click submit
 - Then don't do anything else and wait
+
 If there is a waiting queue, just wait the end of the queue to do the same steps.
 
 You won't need to do it the next times thanks to cookies save.
