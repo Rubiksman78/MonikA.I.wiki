@@ -15,7 +15,7 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
-Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to local installation.
+Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to local installation. Otherwise you won't be able to use chatbots. Be sure to follow these instructions before launching the main scripts.
 
 # How to customize character JSON
 
