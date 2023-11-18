@@ -3,6 +3,7 @@
 - Follow the instructions of [text-generation-webui](https://github.com/oobabooga/text-generation-webui) to download the repository and launch `start_linux.sh`, `start_windows.bat`, `start_macos.sh`, or `start_wsl.bat` as indicated.
 - On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=50% height=50%>
+
 - Note the name of the model, for instance `PygmalionAI/pygmalion-2.7b`
 - In the `text-generation-webui` window, load the model in the Model tab by writing the precedent name of the model in the Donwload model section.
 - Once the model downloaded, click on Model at the top left and select the model.
