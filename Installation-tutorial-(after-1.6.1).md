@@ -13,7 +13,8 @@
 - Double click `setup_gpu.bat` if you have a GPU setup with Nvidia,CUDA,cudNN and want to use it for faster execution (Reminder: Be sure to have setup the Nvidia Drivers, **CUDA 11.7** (download the 11.7 version and not another one) and the corresponding cudNN (tutorial [here](https://medium.com/geekculture/install-cuda-and-cudnn-on-windows-linux-52d1501a8805)) )
 - Download the Tortoise TTS models in this [drive](https://drive.google.com/file/d/1yAoG1cl5gEwa1thcTi-Mwma5AIaWCQxN/view?usp=sharing) if you want to use it and put the two folders inside the zip in your folder `C:/Users/YourName/.cache/`
 - Double click `update.bat` to update this folder
-- Double click `run.bat` that will call automatically `main.py` and begin to play (same for `voice.bat` that will call `voicing.py`)
+- Double click `run.bat` that will call automatically `main.py` and begin to play (same for `voice.bat` that will call `voicing.py`). If you intend to use chatbots, be sure to follow the instructions on this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand.
+
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
 
 # Update new versions
