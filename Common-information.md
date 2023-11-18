@@ -56,4 +56,4 @@ On CPU, it can take 10x more time to generate the voice (Tortoise TTS can have u
 # Ressources warning
 
 Because of the high usage of Machine Learning algorithms, the inference can be quite long on CPU so it is advised to have a functional GPU for a better experience.
-You would need also more RAM than usually, deactivate the TTS model, the emotion detection, the action model, the Speech recognition or the Pygmalion chatbots if it is taking too much ressources.
+You would need also more RAM than usually, deactivate the TTS model, the emotion detection, the action model, the Speech recognition or the chatbots if it is taking too much ressources.
