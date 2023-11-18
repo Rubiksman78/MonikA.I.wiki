@@ -43,7 +43,8 @@ The submod is in Releases under the name `Monik.A.I-game-version.zip`. To add it
 
 # Usage
 
-Execute `python main.py` for the chatbot things and fill in the window the same as for the user version. Don't launch DDLC yourself, it will open automatically (unless you check the option `Launch yourself`).
+Execute `python main.py` for the chatbot things and fill in the window the same as for the user version. Don't launch DDLC yourself, it will open automatically (unless you check the option `Launch yourself`). If you intend to use chatbots, be sure to follow the instructions on this[page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand.
+
 When the browser page launches, it can happen that you have to solve the captcha yourself, use debug mode if that happens.
 
 For voicing of the game in real time, run `python voicing.py` and launch DDLC yourself when the message `Waiting for connection...` appears.
