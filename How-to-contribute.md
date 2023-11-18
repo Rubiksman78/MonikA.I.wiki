@@ -4,9 +4,7 @@ These are some ideas that come in my mind but it is surely not exhaustive. Feel 
 
 - Add saving history of conversations to see again your best interactions
 - Making it like a messaging app with questions/answers listed on a same window
-- Define better facial expressions corresponding to predifined emotions (happiness,fear,surprise...)
 - Link this with Live2D for face movements with speech and emotions (waiting for MAS migration)
-- Face recognition for Monika only to recognize you
 - Training new models for MEL Spectrogram Generation (Mixed TTS...) and Vocoders (UnivNet...)
 
 # How can you contribute:
@@ -22,7 +20,6 @@ There are other renpy files available:
 - `monikai_actions.rpy` to define what actions can Monika do from reading the chat
 - `monikai_buttons.rpy` for the buttons on the main screen to use text chat or voice chat
 - `monikai_chat.rpy` for the main functions about chatting with the bot
-- `monikai_emotion.rpy` to do the facial emotion detection
 - `monikai_topics.rpy` (explained before)
 - `monikai_voicing.rpy` to overwrite the `renpy.say` for the full voicing mode
 - `monikai_live2d_voicing` to do live2D animation sync with TTS (not working yet with current MAS version)
