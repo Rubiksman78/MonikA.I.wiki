@@ -13,8 +13,6 @@
 - Double click `startup.bat` to launch the installation and select the options you only need.
 - Double click `run.bat` that will call automatically `main.py` and begin to play (same for `voice.bat` that will call `voicing.py`). If you intend to use chatbots, be sure to follow the instructions on this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand.
 
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_2.png" width=30% height=30%>
-
 # Update new versions
 
 To update to versions coming after 2.0, you'll just have to:
