@@ -1,4 +1,4 @@
-(To be updates for 2.0)
+(To be updated for 2.0)
 # Installation
 
 - Clone the repository or download the latest release (`source code.zip`)
