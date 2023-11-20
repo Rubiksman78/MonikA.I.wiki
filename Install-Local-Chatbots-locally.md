@@ -1,3 +1,5 @@
+(Refer to this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally/52bd002e54f749a9f15a8264e0bbdb594cb3e84b) before 2.0 update)
+
 # How to add chatbots models
 
 - Follow the instructions of [text-generation-webui](https://github.com/oobabooga/text-generation-webui) to download the repository and launch `start_linux.sh`, `start_windows.bat`, `start_macos.sh`, or `start_wsl.bat` as indicated.
