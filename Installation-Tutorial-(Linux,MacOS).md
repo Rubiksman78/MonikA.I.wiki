@@ -1,8 +1,9 @@
+(To be updates for 2.0)
 # Installation
 
 - Clone the repository or download the latest release (`source code.zip`)
 - Go to the project folder with your favorite IDE
-- Be sure to have Python installed (3.8 or 3.9), it is not tested and functional before 3.7 and after 3.10.
+- Be sure to have Python installed (3.9), it is not tested and functional for other versions with conflicts between several libraries.
 
 To setup all the libraries:
 - Run these commands in a terminal opened within the project folder to install the packages (the 2nd one only if you want and can use GPU):
