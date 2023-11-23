@@ -7,6 +7,6 @@
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_5.png" width=50% height=50%>
 
 - Note the name of the model, for instance `PygmalionAI/pygmalion-2.7b`
-- In the `text-generation-webui` window, load the model in the Model tab by writing the precedent name of the model in the Donwload model section.
+- In the `text-generation-webui` window, load the model in the Model tab by writing the precedent name of the model in the Download model section.
 - Once the model downloaded, click on Model at the top left and select the model.
 - Several options are made available in [text-generation-webui](https://github.com/oobabooga/text-generation-webui), just be sure to select `use_fast` if the model you've chosen doesn't have a proper tokenizer which would return an error. Then click load.
