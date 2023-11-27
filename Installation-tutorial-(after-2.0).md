@@ -18,6 +18,7 @@ Be sure to follow the instructions on this [page](https://github.com/Rubiksman78
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/startup.png" width=50% height=50%>
 
 - Double click `run.bat` that will call automatically `main.py` (same for `voice.bat` that will call `voicing.py`). Be sure to check if the `text-generation-webui` is launched and the model loaded before running `run.bat`.
+- Check this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Common-information) for more information about the options on the login screen and various general information for common usage.
 
 # Update new versions
 
