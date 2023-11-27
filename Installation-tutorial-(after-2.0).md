@@ -26,3 +26,9 @@ To update to versions coming after 2.0, you'll just have to:
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
 
 You can run the updater if there are some bugs too, they might have been fixed with an update.
+
+# Video tutorial
+
+A video tutorial for installation on CPU + Windows is available here:
+
+[![Video tutorial](https://img.youtube.com/vi/NMGPiz4KiAk/0.jpg)](https://www.youtube.com/watch?v=NMGPiz4KiAk)
