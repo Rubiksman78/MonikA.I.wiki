@@ -12,3 +12,4 @@
 
 - Once the model downloaded, click on Model at the top left and select the model.
 - Several options are made available in [text-generation-webui](https://github.com/oobabooga/text-generation-webui), just be sure to select `use_fast` if the model you've chosen doesn't have a proper tokenizer which would return an error. Then click load.
+- You can customize the character used for the conversation by putting a proper example in the folder `characters` of `text-generation-webui`. An example for Monika is available in the Monik.A.I folder named `monika.yaml` that you can put in the said folder and then select in the `text-generation-webui` window.
