@@ -15,7 +15,9 @@ Be sure to follow the instructions on this [page](https://github.com/Rubiksman78
 
 - Unzip `MonikAI_version.zip` at the location you want (avoid putting it in your DDLC folder)
 - Double click `startup.bat` to launch the installation and select the options you only need.
-- Double click `run.bat` that will call automatically `main.py` and begin to play (same for `voice.bat` that will call `voicing.py`). 
+<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/startup.png" width=50% height=50%>
+
+- Double click `run.bat` that will call automatically `main.py` (same for `voice.bat` that will call `voicing.py`). Be sure to check if the `text-generation-webui` is launched and the model loaded before running `run.bat`.
 
 # Update new versions
 
