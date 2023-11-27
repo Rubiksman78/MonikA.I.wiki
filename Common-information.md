@@ -7,31 +7,19 @@ Explanation of each option:
    - ***Launch Yourself***: `No` if you want MAS to open automatically, `Yes` if you prefer to launch MAS yourself after the message `Waiting for connection...` appears in terminal (don't need `game_path` in the latter)
    - ***Use Actions***: let Monika take control of the game from the chat. Example: You say "I have to leave sorry", she will understand the sentence and close the game after answering you. (Warning: sometimes if the sentence is ambiguate, an unintended action can be triggered but no affection points are lost anyway)
    - ***Use TTS***: use speech generation with the chatbot
-   - ***TTS model***: model used for voice cloning (YourTTS or Tortoise-TTS)
+   - ***TTS model***: model used for voice cloning (YourTTS or Tortoise-TTS). Tortoise-TTS might be far slower on CPU
    - ***Use Speech Recognition***: enable recognition of your own voice to do speech to text when chatting
-   - ***Use Debug Mode***: display browser for chatbots
    - ***Voice Sample(Tortoise)***: reference samples for Tortoise
    - ***Voice Sample (YourTTS)***: reference voice for YourTTS
+   - ***WebUI Path***: the absolute path of the launcher file for `text-generation-webui`, for instance `.../text-generation-webui/start_windows.bat`
+   - ***Launch Yourself***: same as above if you prefer to launch the webui yourself. In both cases, be sure that webUI is launched and that you have loaded the model on the UI.
+
 Be sure to click every button with the option you want and fill in everything
 Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yourself`)! 
 
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/updated_gui.png" width=35% height=35%>
 
-Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to local installation. Otherwise you won't be able to use chatbots. Be sure to follow these instructions before launching the main scripts.
-
-# How to customize character JSON
-
-You can modify the json you give to the chatbot to make it impersonate the character better.
-It has to be in this format:
-```
-{
-"char_name":"M",
-"char_persona":"[Character(\"M\")\n{\nSpecies(\"Human\")\nPersonality(\"Friendly\" + \"Confident\") "She likes chocolate\",
-"char_greeting":"Hello, welcome to my space!",
-"world_scenario":"Roleplay in the world of DDLC",
-"example_dialogue":"<START>\nYou: Hello, how are you?\nM: I am fine thank you!"
-}
-```
+Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to installation of the chatbot models and the customization of character persona. Otherwise you won't be able to use chatbots. Be sure to follow these instructions before launching the main scripts.
 
 # Features in MAS
 
@@ -58,4 +46,4 @@ On CPU, it can take 10x more time to generate the voice (Tortoise TTS can have u
 # Ressources warning
 
 Because of the high usage of Machine Learning algorithms, the inference can be quite long on CPU so it is advised to have a functional GPU for a better experience.
-You would need also more RAM than usually, deactivate the TTS model, the emotion detection, the action model, the Speech recognition or the chatbots if it is taking too much ressources.
+You would need also more RAM than usually, deactivate the TTS model,the action model, the Speech recognition or the chatbots if it is taking too much ressources.
