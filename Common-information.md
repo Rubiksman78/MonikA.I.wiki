@@ -21,6 +21,13 @@ Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yours
 
 Please refer to the wiki [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) dedicated to installation of the chatbot models and the customization of character persona. Otherwise you won't be able to use chatbots. Be sure to follow these instructions before launching the main scripts.
 
+# Customize Monika's voice
+
+For Your TTS model (worse but faster, ~5s per turn):
+You can change the voice used by putting a `.wav` file in the `coquiai_audios` folder. The longer the extract, the longer TTS will take to generate the audio at each turn.
+
+For Tortoise TTS model (better but slower, ~40s per turn): You can change the voice samples in `tortoise_audios` folder. Create your own character by adding a folder with the name of your character and put the audio samples in it. The samples must be around 10 seconds long and at the number of 5 maximum. There are some default samples in `monika_voice` made from this [post](https://www.reddit.com/r/MASFandom/comments/10sz2z3/giving_monika_a_voice_using_new_ai_technology_to/) thanks to [u/VBandit47](https://www.reddit.com/user/VBandit47/).
+
 # Features in MAS
 
 If you want or don't want to use the feature where Monika can control actions directly, be sure to check the option on the login screen and **also** the option in Submod settings directly in MAS.
@@ -31,13 +38,6 @@ You can also disable the buttons for chat on the main screen and keep only the o
 
 # Antivirus warning
 Your antivirus might block the execution of the file but it is a common issue with python files. All the code is available here for transparency.
-
-# Customize Monika's voice
-
-For Your TTS model (worse but faster, ~5s per turn):
-You can change the voice used by putting a `.wav` file in the `coquiai_audios` folder. The longer the extract, the longer TTS will take to generate the audio at each turn.
-
-For Tortoise TTS model (better but slower, ~40s per turn): You can change the voice samples in `tortoise_audios` folder. Create your own character by adding a folder with the name of your character and put the audio samples in it. The samples must be around 10 seconds long and at the number of 5 maximum. There are some default samples in `monika_voice` made from this [post](https://www.reddit.com/r/MASFandom/comments/10sz2z3/giving_monika_a_voice_using_new_ai_technology_to/) thanks to [u/VBandit47](https://www.reddit.com/user/VBandit47/).
 
 # Ressources warning
 
