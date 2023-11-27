@@ -1,5 +1,11 @@
 # Installation
 
+## Download text-generation-webui
+
+Be sure to follow the instructions on this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand to install chatbot models.
+
+## Monik.A.I Installation
+
 - Clone the repository or download the latest release (`source code.zip`)
 - Go to the project folder with your favorite IDE
 - Be sure to have Python installed (3.9), it is not tested and functional for other versions with conflicts between several libraries.
