@@ -39,8 +39,6 @@ You can change the voice used by putting a `.wav` file in the `coquiai_audios` f
 
 For Tortoise TTS model (better but slower, ~40s per turn): You can change the voice samples in `tortoise_audios` folder. Create your own character by adding a folder with the name of your character and put the audio samples in it. The samples must be around 10 seconds long and at the number of 5 maximum. There are some default samples in `monika_voice` made from this [post](https://www.reddit.com/r/MASFandom/comments/10sz2z3/giving_monika_a_voice_using_new_ai_technology_to/) thanks to [u/VBandit47](https://www.reddit.com/user/VBandit47/).
 
-<img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/new_version_3.png" width=35% height=35%>
-
 # Ressources warning
 
 Because of the high usage of Machine Learning algorithms, the inference can be quite long on CPU so it is advised to have a functional GPU for a better experience.
