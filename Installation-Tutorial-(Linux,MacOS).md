@@ -20,7 +20,7 @@ The submod is in Releases under the name `Monik.A.I-game-version.zip`. To add it
 
 # Usage
 
-Execute `python main.py` for the chatbot feature and fill in the window the same way as for the user version. Refer to common information usage for more information about the meaning of the options. Be sure to follow the instructions on this[page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand.
+Execute `python main.py` for the chatbot feature and fill in the window the same way as for the user version. Refer to common information usage [here](https://github.com/Rubiksman78/MonikA.I/wiki/Common-information) for more information about the meaning of the options. Be sure to follow the instructions on this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) to add chatbot models.
 
 For voicing of the game in real time, run `python voicing.py` and launch DDLC yourself when the message `Waiting for connection...` appears.
 
@@ -31,6 +31,6 @@ To update, you'll just have to:
 ```
 git fetch origin
 git reset --hard origin
-"libs/pythonlib/python.exe" -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 - Download the latest `Monik.A.I-game-version.zip` in `Releases` or use the Auto Updater directly in MAS.
