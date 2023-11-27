@@ -1,18 +1,17 @@
 # Installing the mod
 
+## Download text-generation-webui
+
+Be sure to follow the instructions on this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand to install chatbot models.
+
+## Monik.A.I Installation
+
 - Install `git` for your OS: https://git-scm.com/downloads
 - Go to the Github project: https://github.com/Rubiksman78/MonikA.I
 - Go to `Releases` and download:
    - `Monik.A.I-game-version.zip`
    - `Monik.A.I-version.zip` from the Drive link
 - Unzip `MonikA.I-game-version.zip` and put it in your DDLC folder, at the same level as the existing game (they have to merge together)
-
-## Download text-generation-webui
-
-Be sure to follow the instructions on this [page](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) beforehand to install chatbot models.
-
-## Setup the main script
-
 - Unzip `MonikAI_version.zip` at the location you want (avoid putting it in your DDLC folder)
 - Double click `startup.bat` to launch the installation and select the options you only need.
 <img src="https://github.com/Rubiksman78/MonikA.I/blob/main/images/startup.png" width=50% height=50%>
