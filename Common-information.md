@@ -12,7 +12,7 @@ Explanation of each option:
    - ***Voice Sample(Tortoise)***: reference samples for Tortoise
    - ***Voice Sample (YourTTS)***: reference voice for YourTTS
    - ***WebUI Path***: the absolute path of the launcher file for `text-generation-webui`, for instance `.../text-generation-webui/start_windows.bat`
-   - ***Launch Yourself***: same as above if you prefer to launch the webui yourself. In both cases, be sure that webUI is launched and that you have loaded the model on the UI.
+   - ***Launch Yourself***: same as above if you prefer to launch the webui yourself. In both cases, be sure that webUI is launched and that you have loaded the model on the UI. Check [this](https://github.com/Rubiksman78/MonikA.I/wiki/Install-Local-Chatbots-locally#how-to-add-these-chatbots-models) for more information about `text-generation-webui` launch.
 
 Be sure to click every button with the option you want and fill in everything
 Submit and play (no need to launch DDLC yourself if you didn't use `Launch Yourself`)! 
